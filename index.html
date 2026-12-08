@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AUDIOVISULIZE-SOUND</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="title-group">
+      <h1>Audiovisulize</h1>
+      <p>24 houres day</p>
+    </div>
+    <button class="play-btn" id="playBtn">Play</button>
+    <div class="controls">
+      <input type="range" id="seekBar" value="0" min="0" max="100" step="0.1" />
+      <div class="time-row">
+        <span id="currentTime">0:00</span>
+        <span id="duration">0:00</span>
+      </div>
+    </div>
+  </div>
+  <audio id="audioPlayer" src="24houres_2min.wav" preload="auto"></audio>
+  <script src="player.js"></script>
+</body>
+</html>
